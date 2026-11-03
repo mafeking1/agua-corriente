@@ -1,7 +1,10 @@
+# robots.txt — filtro-agua.torcua.com.ar
+# xAI (Grok) no declara rastreador con nombre: lo cubre "User-agent: *".
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
+# OpenAI
 User-agent: GPTBot
 Allow: /
 
@@ -11,6 +14,7 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+# Anthropic
 User-agent: ClaudeBot
 Allow: /
 
@@ -20,15 +24,67 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 
+# Google y Gemini
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# Meta (Facebook, Instagram, WhatsApp, Meta AI). No bloquear: sin ellos los links salen sin vista previa.
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: meta-externalfetcher
+Allow: /
+
+User-agent: Meta-WebIndexer
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+# Microsoft (Bing y Copilot)
+User-agent: bingbot
+Allow: /
+
+# Apple
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Amazon
+User-agent: Amazonbot
+Allow: /
+
+# Perplexity
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: Perplexity-User
 Allow: /
 
-User-agent: Google-Extended
+# DuckDuckGo
+User-agent: DuckAssistBot
 Allow: /
 
+# Mistral
+User-agent: MistralAI-User
+Allow: /
+
+# ByteDance
+User-agent: Bytespider
+Allow: /
+
+# Common Crawl
 User-agent: CCBot
 Allow: /
 
